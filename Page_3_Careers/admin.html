@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Spice Junction — Admin Panel</title>
+  <link rel="stylesheet" href="admin.css" />
+
+  <!-- Firebase v8 CDN (Auth + Firestore) -->
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-auth.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-firestore.js"></script>
+</head>
+<body>
+
+  <!-- Page Header -->
+  <header class="admin-header">
+    <h1>🌶 Spice Junction — Admin Panel</h1>
+  </header>
+
+  <!-- ======= LOGIN VIEW ======= -->
+  <!--
+    TEST CREDENTIALS (pre-created in Firebase console):
+    Email:    admin@spicejunction.in
+    Password: Admin@1234
+  -->
+  <div id="loginView" class="login-card">
+    <h2>Admin Sign In</h2>
+
+    <div class="form-group">
+      <label for="loginEmail">Email Address</label>
+      <input type="email" id="loginEmail" placeholder="Enter admin email" />
+    </div>
+
+    <div class="form-group">
+      <label for="loginPassword">Password</label>
+      <input type="password" id="loginPassword" placeholder="Enter password" />
+    </div>
+
+    <button class="admin-btn" id="btnLogin">Login</button>
+
+    <!-- DOM-based error — no alert() used -->
+    <div class="login-error" id="loginError"></div>
+  </div>
+
+  <!-- ======= DASHBOARD VIEW (hidden until login) ======= -->
+  <div id="dashboardView" style="display:none;" class="dashboard">
+
+    <div class="dash-header">
+      <h2>📋 Job Applications</h2>
+      <button class="logout-btn" id="btnLogout">Logout</button>
+    </div>
+
+    <!-- Loading state -->
+    <div class="status-msg" id="loadingState">Loading applications...</div>
+
+    <!-- Empty state -->
+    <div class="status-msg" id="emptyState" style="display:none;">
+      No applications received yet.
+    </div>
+
+    <!-- Applications Table -->
+    <div class="table-wrapper">
+      <table id="applicationsTable" style="display:none;">
+        <thead>
+          <tr>
+            <th>S.No</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Phone</th>
+            <th>Position</th>
+            <th>Experience</th>
+            <th>Why Hire?</th>
+            <th>Submitted At</th>
+          </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+      </table>
+    </div>
+
+  </div>
+
+  <script src="firebase-config.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

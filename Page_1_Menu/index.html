@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Spice Junction — Menu</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="nav-logo">🌶 Spice Junction</div>
+    <div class="nav-links">
+      <a href="index.html" class="active">Menu</a>
+      <a href="../Page_2_About/index.html">About</a>
+      <a href="../Page_3_Careers/careers.html">Careers</a>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <header class="hero">
+    <h1>Spice Junction</h1>
+    <p class="tagline">Bold spices. Honest flavours. Every plate, a story.</p>
+  </header>
+
+  <!-- Category Filter Buttons -->
+  <section class="filter-section">
+    <div class="filter-buttons" id="filterButtons">
+      <button class="filter-btn active" data-category="All">All</button>
+      <button class="filter-btn" data-category="Starters">Starters</button>
+      <button class="filter-btn" data-category="Main Course">Main Course</button>
+      <button class="filter-btn" data-category="Biryani">Biryani</button>
+      <button class="filter-btn" data-category="Desserts">Desserts</button>
+      <button class="filter-btn" data-category="Beverages">Beverages</button>
+    </div>
+  </section>
+
+  <!-- Menu Cards Grid -->
+  <main class="menu-wrapper">
+    <div class="menu-grid" id="menuContainer"></div>
+  </main>
+
+  <!-- Sticky Cart Bar -->
+  <div class="cart-bar" id="cartBar">
+    <div class="cart-summary" id="cartSummary" onclick="toggleCartDetails()">
+      <span>🛒 <span id="cartCount">0</span> items</span>
+      <span>Total: ₹<span id="cartTotal">0</span></span>
+      <span class="cart-toggle-hint">▲ View Cart</span>
+    </div>
+    <!-- Expanded cart breakdown -->
+    <div class="cart-details" id="cartDetails" style="display:none;">
+      <div id="cartItemsList"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

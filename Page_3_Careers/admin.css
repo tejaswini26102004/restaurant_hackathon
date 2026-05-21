@@ -1,0 +1,209 @@
+/* =============================================
+   SPICE JUNCTION — ADMIN PANEL STYLES
+   ============================================= */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Georgia, 'Times New Roman', serif;
+  background-color: #fdf6f0;
+  color: #2c1810;
+  min-height: 100vh;
+}
+
+/* ---- Header ---- */
+.admin-header {
+  background-color: #7c0430;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 1.2rem;
+}
+
+.admin-header h1 {
+  font-size: 1.6rem;
+  letter-spacing: 1px;
+}
+
+/* ---- Login Card ---- */
+.login-card {
+  max-width: 420px;
+  margin: 60px auto;
+  background: white;
+  padding: 36px;
+  border-radius: 14px;
+  box-shadow: 0 6px 24px rgba(0,0,0,0.1);
+}
+
+.login-card h2 {
+  color: #7c0430;
+  margin-bottom: 24px;
+  text-align: center;
+  font-size: 1.5rem;
+}
+
+/* ---- Form Groups ---- */
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 6px;
+  color: #3a1a10;
+  font-size: 0.95rem;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1.5px solid #d0a0b0;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  color: #2c1810;
+  transition: border-color 0.2s;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #ac124d;
+  box-shadow: 0 0 0 3px rgba(172, 18, 77, 0.12);
+}
+
+/* ---- Login Button ---- */
+.admin-btn {
+  width: 100%;
+  background-color: #ac124d;
+  color: white;
+  border: none;
+  padding: 13px;
+  font-size: 1rem;
+  font-family: inherit;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.admin-btn:hover {
+  background-color: #7c0430;
+}
+
+/* DOM-based login error (no alert) */
+.login-error {
+  color: #c62828;
+  margin-top: 12px;
+  font-size: 0.9rem;
+  text-align: center;
+  min-height: 20px;
+}
+
+/* ---- Dashboard ---- */
+.dashboard {
+  max-width: 1300px;
+  margin: 40px auto;
+  padding: 0 20px 40px;
+}
+
+.dash-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #f0d0dc;
+  padding-bottom: 14px;
+  margin-bottom: 24px;
+}
+
+.dash-header h2 {
+  color: #7c0430;
+  font-size: 1.5rem;
+}
+
+/* ---- Logout Button ---- */
+.logout-btn {
+  background-color: #7c0430;
+  color: white;
+  border: none;
+  padding: 9px 20px;
+  font-family: inherit;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.logout-btn:hover {
+  background-color: #5c0220;
+}
+
+/* ---- Status Messages (loading / empty) ---- */
+.status-msg {
+  text-align: center;
+  color: #6b4226;
+  font-style: italic;
+  padding: 30px;
+  font-size: 1rem;
+}
+
+/* ---- Table ---- */
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+}
+
+thead tr {
+  background-color: #ac124d;
+  color: white;
+}
+
+th, td {
+  padding: 12px 14px;
+  text-align: left;
+  border-bottom: 1px solid #f0d0dc;
+  font-size: 0.88rem;
+}
+
+th {
+  font-weight: bold;
+  font-size: 0.9rem;
+  white-space: nowrap;
+}
+
+tbody tr:hover {
+  background-color: #fff5f8;
+}
+
+tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* Zebra striping */
+tbody tr:nth-child(even) {
+  background-color: #fff0f4;
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 768px) {
+  .login-card {
+    margin: 30px 16px;
+    padding: 24px 18px;
+  }
+
+  .admin-header h1 {
+    font-size: 1.2rem;
+  }
+}

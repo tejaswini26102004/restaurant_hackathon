@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Spice Junction — Careers</title>
+  <link rel="stylesheet" href="careers.css" />
+
+  <!-- Firebase v8 CDN -->
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-firestore.js"></script>
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="nav-logo">🌶 Spice Junction</div>
+    <div class="nav-links">
+      <a href="../Page_1_Menu/index.html">Menu</a>
+      <a href="../Page_2_About/index.html">About</a>
+      <a href="careers.html" class="active">Careers</a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero">
+    <h1>Join Our Team</h1>
+    <p>Be part of something that nourishes people — every single day.</p>
+  </header>
+
+  <!-- Application Form Section -->
+  <main class="form-section">
+    <div class="form-card">
+      <h2>Join Our Team at Spice Junction</h2>
+      <p class="form-intro">
+        We're always looking for passionate, hardworking individuals to join our family.
+        Fill in your details below and we'll get back to you as soon as possible!
+      </p>
+
+      <!-- Success Banner (hidden by default) -->
+      <div class="success-banner" id="successBanner" style="display:none;">
+        ✅ Application submitted successfully! We'll be in touch soon.
+      </div>
+
+      <!-- Error Banner (hidden by default) -->
+      <div class="error-banner" id="errorBanner" style="display:none;"></div>
+
+      <!-- Application Form -->
+      <form id="applicationForm" novalidate>
+
+        <!-- Full Name -->
+        <div class="form-group">
+          <label for="fullName">Full Name <span class="required">*</span></label>
+          <input type="text" id="fullName" placeholder="e.g. Priya Sharma" />
+          <span class="field-error" id="err-fullName"></span>
+        </div>
+
+        <!-- Email -->
+        <div class="form-group">
+          <label for="email">Email Address <span class="required">*</span></label>
+          <input type="email" id="email" placeholder="e.g. priya@email.com" />
+          <span class="field-error" id="err-email"></span>
+        </div>
+
+        <!-- Phone -->
+        <div class="form-group">
+          <label for="phone">Phone Number <span class="required">*</span></label>
+          <input type="tel" id="phone" placeholder="e.g. 9876543210" />
+          <span class="field-error" id="err-phone"></span>
+        </div>
+
+        <!-- Position -->
+        <div class="form-group">
+          <label for="position">Position Applied For <span class="required">*</span></label>
+          <select id="position">
+            <option value="">-- Select a position --</option>
+            <option value="Chef">Chef</option>
+            <option value="Waiter">Waiter</option>
+            <option value="Manager">Manager</option>
+            <option value="Delivery">Delivery</option>
+            <option value="Cashier">Cashier</option>
+          </select>
+          <span class="field-error" id="err-position"></span>
+        </div>
+
+        <!-- Experience -->
+        <div class="form-group">
+          <label for="experience">Experience (in years) <span class="required">*</span></label>
+          <input type="number" id="experience" min="0" placeholder="e.g. 3" />
+          <span class="field-error" id="err-experience"></span>
+        </div>
+
+        <!-- Why Hire You -->
+        <div class="form-group">
+          <label for="reason">Why should we hire you? <span class="required">*</span></label>
+          <textarea id="reason" rows="5" placeholder="Minimum 20 characters..."></textarea>
+          <span class="field-error" id="err-reason"></span>
+        </div>
+
+        <!-- Submit Button -->
+        <button type="button" class="submit-btn" id="submitBtn" onclick="submitApplication()">
+          Submit Application
+        </button>
+
+      </form>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>🌶 Spice Junction &nbsp;|&nbsp; &copy; 2025 All rights reserved.</p>
+    <div class="footer-social">
+      <a href="#">Facebook</a>
+      <a href="#">Instagram</a>
+      <a href="#">Twitter</a>
+    </div>
+  </footer>
+
+  <script src="firebase-config.js"></script>
+  <script src="careers.js"></script>
+</body>
+</html>
